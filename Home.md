@@ -1,6 +1,6 @@
 Welcome to the 22 wiki!
 
 
-#Hola
+# Hola
 
 ## HolaHola
